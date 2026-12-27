@@ -2,9 +2,9 @@
 
 We compared two Unitree G1 walking policies in simulated steady wind and gusts.
 
-**Simulation data + analysis** · Python · CSV
+**Project simulation data and a new analysis script** · Python · CSV
 
-[Project gallery](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/#project-wind) · [Project brief (PDF)](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/files/humanoid-wind-study.pdf)
+[Project gallery](https://anukumarakurup.com/#project-wind) · [Project brief (PDF)](https://anukumarakurup.com/files/humanoid-wind-study.pdf)
 
 <img src="preview.jpg" width="640" alt="Segment drag forces">
 
